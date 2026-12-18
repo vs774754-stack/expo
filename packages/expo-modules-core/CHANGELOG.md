@@ -1,5 +1,12 @@
 # Changelog
 
+## 59.0.6
+
+### Patch Changes
+
+- Updated dependencies. ([#55762](https://github.com/expo/expo/pull/55762))
+  - expo-modules-jsi@59.0.4
+
 ## 59.0.5
 
 ### Patch Changes

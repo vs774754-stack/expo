@@ -1,5 +1,14 @@
 # Changelog
 
+## 59.0.6
+
+### Patch Changes
+
+- Updated dependencies. ([#55672](https://github.com/expo/expo/pull/55672))
+  - @expo/metro-config@59.0.6
+  - expo-modules-core@59.0.6
+  - @expo/cli@59.0.6
+
 ## 59.0.5
 
 ### Patch Changes
